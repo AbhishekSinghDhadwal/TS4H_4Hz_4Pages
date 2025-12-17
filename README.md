@@ -1,4 +1,9 @@
 # TS4H SUD Risk Pipeline
+Hi, this is the source code associated with the paper "4 Hz, 4 Pages: Just-in-Time Substance Use Relapse Risk Detection from Wearable Time Series Data" : https://openreview.net/pdf?id=1PaFJYELBu
+
+It contains the moving parts that are used for building the code's pipeline. Pipeline diagram below: 
+
+<img width="2000" height="1414" alt="pipeline_diagram(1)" src="https://github.com/user-attachments/assets/7103eba5-524d-4195-8804-04752660736f" />
 
 A minimal, CPU-first pipeline for just-in-time SUD binary risk detection from wearable time series. Two Python source files under `src/`: `core.py` and `cli.py`. Baselines: CompactFeatures + Logistic/Ridge (fallback) and optional MiniRocket+Ridge when `sktime` is available. Includes LOSO evaluation and streaming inference.
 
