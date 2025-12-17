@@ -1,5 +1,5 @@
 # TS4H SUD Risk Pipeline
-Hi, this is the source code associated with the paper "4 Hz, 4 Pages: Just-in-Time Substance Use Relapse Risk Detection from Wearable Time Series Data" : https://openreview.net/pdf?id=1PaFJYELBu
+This is the source code associated with the paper "4 Hz, 4 Pages: Just-in-Time Substance Use Relapse Risk Detection from Wearable Time Series Data" : https://openreview.net/pdf?id=1PaFJYELBu
 
 It contains the moving parts that are used for building the code's pipeline. Pipeline diagram below: 
 
